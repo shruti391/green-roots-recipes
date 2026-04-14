@@ -4,7 +4,7 @@ A fully client-side web application for discovering and sharing plant-based, sus
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 greenplate/
@@ -26,17 +26,17 @@ greenplate/
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. **Download** all files, keeping the folder structure intact.
 2. **Open** `index.html` in a modern browser (Chrome, Firefox, Edge, Safari).
 3. No server, no installation, no npm — works completely offline after loading fonts.
 
-> ⚠️ If fonts don't load offline, the app still works — it falls back to system serif/sans-serif fonts.
+> If fonts don't load offline, the app still works — it falls back to system serif/sans-serif fonts.
 
 ---
 
-## 🔧 Technologies Used
+## Technologies Used
 
 | Technology | How it's used |
 |---|---|
@@ -48,7 +48,7 @@ greenplate/
 
 ---
 
-## 💾 SQL Database Layer (`js/db.js`)
+## SQL Database Layer (`js/db.js`)
 
 The database is implemented as a **SQL simulation layer** that:
 - Uses `localStorage` for persistence across browser sessions
@@ -88,7 +88,7 @@ DB.countRecipes()                  // SELECT COUNT(*) FROM recipes
 
 ---
 
-## ✨ Features
+## Features
 
 - **Home Page** — Hero section, animated counters, featured recipe cards, category grid
 - **Explore Page** — Live search, category filter, difficulty filter, load-more pagination
@@ -102,7 +102,7 @@ DB.countRecipes()                  // SELECT COUNT(*) FROM recipes
 
 ---
 
-## 🌱 Seed Data
+## Seed Data
 
 7 sample recipes are pre-loaded on first run:
 1. Golden Turmeric Buddha Bowl (Lunch, Easy)
@@ -115,7 +115,7 @@ DB.countRecipes()                  // SELECT COUNT(*) FROM recipes
 
 ---
 
-## 🔍 Browser Console (SQL Logs)
+## Browser Console (SQL Logs)
 
 Open DevTools → Console to see live SQL queries as you use the app:
 ```
@@ -126,7 +126,7 @@ Open DevTools → Console to see live SQL queries as you use the app:
 
 ---
 
-## 📱 Browser Support
+## Browser Support
 
 - Chrome 80+
 - Firefox 75+
@@ -135,4 +135,4 @@ Open DevTools → Console to see live SQL queries as you use the app:
 
 ---
 
-*Made with 💚 for sustainable eating.*
+
